@@ -1,0 +1,95 @@
+# 🐾 Piquis Vet — Landing Page
+
+**Organización sin fines de lucro de rescate y adopción de mascotas**
+
+> Proyecto académico desarrollado con Claude AI + HTML/CSS/JS puro.  
+> Publicado en GitHub Pages.
+
+---
+
+## 📌 Descripción
+
+Piquis Vet es una landing page completa para una organización ficticia sin fines de lucro dedicada al rescate y adopción responsable de mascotas. El diseño usa degradados azules, tipografía elegante y un layout responsive que funciona en cualquier dispositivo.
+
+---
+
+## 🗂️ Estructura del proyecto
+
+```
+piquis-vet/
+│
+├── index.html          ← Página principal
+├── css/
+│   └── styles.css      ← Todos los estilos (variables, secciones, responsive)
+├── js/
+│   └── main.js         ← JavaScript: navbar, contadores, formulario, animaciones
+└── README.md           ← Este archivo
+```
+
+---
+
+## 📋 Secciones incluidas
+
+| # | Sección | Descripción |
+|---|---------|-------------|
+| 1 | **Header** | Logo Piquis Vet, menú de navegación funcional, botón CTA amarillo |
+| 2 | **Hero** | Título impactante, descripción, botón de adopción, estadísticas |
+| 3 | **Sobre Nosotros** | Misión, visión e historia de la organización |
+| 4 | **Mascotas en Adopción** | 3 mascotas con imagen, nombre, edad, descripción y botón de adopción |
+| 5 | **Impacto** | 6 beneficios de adoptar + contadores animados |
+| 6 | **Contacto** | Formulario con nombre, email y mensaje |
+| 7 | **Footer** | Redes sociales, información de contacto, derechos reservados |
+
+---
+
+## ⚙️ Tecnologías utilizadas
+
+- **HTML5** — Estructura semántica con comentarios
+- **CSS3** — Variables CSS, Grid, Flexbox, Animations, Media Queries
+- **JavaScript (Vanilla ES6)** — IntersectionObserver, eventos, animaciones
+- **Google Fonts** — Playfair Display + DM Sans
+- **Font Awesome 6** — Iconos
+
+---
+
+## 📱 Responsive Design
+
+La página es completamente adaptable:
+- ✅ Desktop (1160px+)
+- ✅ Tablet (960px)
+- ✅ Mobile (640px y menos)
+- ✅ Menú hamburguesa en móvil
+
+---
+
+## 🚀 Cómo publicar en GitHub Pages
+
+1. Sube el proyecto a un repositorio en GitHub
+2. Ve a **Settings → Pages**
+3. En **Source**, selecciona la rama `main` y carpeta `/ (root)`
+4. Guarda y espera ~2 minutos
+5. Tu página estará en: `https://tu-usuario.github.io/nombre-repo`
+
+---
+
+## 🎨 Paleta de colores
+
+| Variable | Color | Uso |
+|----------|-------|-----|
+| `--blue-deep` | `#0a2540` | Fondo hero, header |
+| `--blue-mid` | `#1a6fa8` | Botones, acentos |
+| `--blue-sky` | `#64d0f0` | Detalles, resaltados |
+| `--yellow` | `#ffd166` | CTA principal, badges |
+| `--green` | `#06d6a0` | Estado "Disponible" |
+
+---
+
+## 📝 Notas del proyecto
+
+- El formulario de contacto es funcional a nivel de UI (no conectado a backend)
+- Las imágenes de mascotas usan emojis optimizados para evitar dependencias externas
+- El código está completamente comentado en español
+
+---
+
+*© 2025 Piquis Vet. Proyecto académico.*
